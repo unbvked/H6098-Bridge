@@ -1,0 +1,6 @@
+out/
+dist/
+logs/
+settings.txt
+*.exe
+*.new
